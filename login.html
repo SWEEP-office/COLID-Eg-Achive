@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COLID EG Archive - 登录</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <!-- 登录/注册界面 -->
+        <div id="auth-container" class="container active">
+            <h1>COLID EG Archive</h1>
+            <div class="auth-tabs">
+                <button class="tab-btn active" data-tab="login">用户登录</button>
+                <button class="tab-btn" data-tab="guest">游客访问</button>
+            </div>
+            
+            <!-- 登录表单 -->
+            <div id="login-form" class="auth-form active">
+                <div class="form-group">
+                    <label for="login-username">用户名</label>
+                    <input type="text" id="login-username" placeholder="请输入用户名">
+                </div>
+                <div class="form-group">
+                    <label for="login-password">密码</label>
+                    <input type="password" id="login-password" placeholder="请输入密码">
+                </div>
+                <button id="login-btn" class="btn btn-primary">登录</button>
+                <p class="error-message" id="login-error"></p>
+            </div>
+            
+            <!-- 游客登录表单 -->
+            <div id="guest-form" class="auth-form">
+                <div class="form-group">
+                    <label for="guest-invite-code">邀请码</label>
+                    <input type="text" id="guest-invite-code" placeholder="请输入今日邀请码">
+                </div>
+                <button id="guest-btn" class="btn btn-primary">使用邀请码访问</button>
+                <p class="error-message" id="guest-error"></p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pako/2.0.4/pako.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sevenzip-min@1.3.2/dist/sevenzip.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
